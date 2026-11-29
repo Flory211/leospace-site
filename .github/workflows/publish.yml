@@ -40,7 +40,7 @@ jobs:
           unzip -oq vkusnye-kartochki-20261127-part2.zip -d _site
       - name: Apply illustrated recipe view
         run: |
-          echo 'ed91c61830a6580ee6a23f34b4ff44e7584df661c78719a4d7e47f13e5be843f  vkusnye-kartochki-poster-view-20261127.zip' | sha256sum --check
+          echo 'cd88117888091d5120e53140c713d37c09f6ca07a88fa23e15e18714deb3d983  vkusnye-kartochki-poster-view-20261127.zip' | sha256sum --check
           unzip -oq vkusnye-kartochki-poster-view-20261127.zip -d _site
       - name: Apply program downloads and launch update
         run: |
